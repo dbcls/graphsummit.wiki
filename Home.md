@@ -3,7 +3,7 @@
 This summit focuses on knowledge graphs and genome graphs, both of which are state-of-the-art technologies for data integration and pangenome analysis. In this context, findings from genome graphs -- such as structural variations -- can be annotated within knowledge graphs.
 
 * Graph Summit [[2025]] in Okinawa
-
+* Graph Summit [[2026]] in Okinawa
 
 ## Previous DBCLS summits
 
